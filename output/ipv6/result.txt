@@ -132,8 +132,10 @@ CGTN纪录,http://nedkoh.go.altare.global/u/IcBCmDxRrzPO27BZ8Aj9spxT/relay/ysp-c
 凤凰香港,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/fengshows-hongkong.flv
 凤凰香港,http://nedkoh.go.altare.global/u/IcBCmDxRrzPO27BZ8Aj9spxT/fengshows-hongkong.flv?live=1
 明珠台,https://cdn.qd.je/163189/mzt
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台,http://r.jdshipin.com/jUx8K
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
+TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 
 🕘️更新时间,#genre#
-2026-12-04 16:11:18,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctv1.m3u8
+2026-12-04 19:33:13,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctv1.m3u8
