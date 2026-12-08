@@ -8,6 +8,6 @@
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/m3u
 
-https://nedkoh.go.altare.global/u/IcBCmDxRrzPO27BZ8Aj9spxT/interface.m3u?relay=1
+https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/interface.m3u
 
 https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u
