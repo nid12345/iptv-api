@@ -4,10 +4,12 @@
 # Filling in the channel name will directly retain the record to the final result, such as: CCTV-1,url, only fill in the interface address will be effective for all channels, multiple records newline input.
 
 
-
+翡翠台,https://cdn.qd.je/163189/fct
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/m3u
 
 https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/interface.m3u
 
 https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u
+
+https://hrtv.118138.xyz/tv_proxy.m3u
