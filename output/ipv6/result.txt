@@ -1,4 +1,4 @@
-📺央视频道,#genre#
+央视频道,#genre#
 CCTV-1,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctv1.m3u8
 CCTV-1,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-cctv1.m3u8
 CCTV-1,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/608807420
@@ -74,12 +74,13 @@ CGTN纪录,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-cgtnwyjl.m3
 怀旧剧场,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctvhjjc.m3u8
 怀旧剧场,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-cctvhjjc.m3u8
 
-📡卫视频道,#genre#
+卫视频道,#genre#
 广东卫视,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-gdws.m3u8
 广东卫视,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-gdws.m3u8
 广东卫视,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/608831231
 浙江卫视,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-zjws.m3u8
 浙江卫视,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-zjws.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 湖南卫视,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-hnws.m3u8
 湖南卫视,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-hnws.m3u8
 北京卫视,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-bjws.m3u8
@@ -155,21 +156,21 @@ CGTN纪录,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-cgtnwyjl.m3
 云南卫视,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-ynws.m3u8
 云南卫视,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/relay/ysp-ynws.m3u8
 
-🇭🇰香港频道,#genre#
-翡翠台,https://cdn3.indevs.in/stream/live/jade/
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+港澳台频道,#genre#
+翡翠台,https://cdn.qd.je/163189/fct
 翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://r.jdshipin.com/62WM7
+翡翠台,https://cdn3.indevs.in/stream/live/hlt/
+翡翠台,http://r.jdshipin.com/krMB5
 凤凰中文,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/fengshows-chinese.flv
 凤凰中文,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/fengshows-chinese.flv?live=1
 凤凰香港,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/fengshows-hongkong.flv
 凤凰香港,https://tv.ned.us.ci/u/I3M25dvF5NQ6dVRS6fxEiNVs/fengshows-hongkong.flv?live=1
 明珠台,https://cdn.qd.je/163189/mzt
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-明珠台,http://r.jdshipin.com/jUx8K
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
+NOW新闻,http://r.jdshipin.com/OeHMu
 
 🕘️更新时间,#genre#
-2026-12-11 22:05:23,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctv1.m3u8
+2026-12-29 12:17:00,https://iptv.nide.qzz.io/u/KkDbhpSFMf91AE3NHpLFxD6J/relay/ysp-cctv1.m3u8
