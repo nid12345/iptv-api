@@ -13,3 +13,4 @@ https://raw.giteeusercontent.com/nid123/live-feed/raw/master/output/relay_extra.
 http://zo.gt.tc/o/i/广东移动.txt
 https://php.946985.filegear-sg.me/jackTV.m3u
 https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u
+https://hrtv.118138.xyz/tv_proxy.m3u
